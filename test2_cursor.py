@@ -29,7 +29,7 @@ import psycopg2
 # STEP 1: Connect to PostgreSQL (northwind_psql)
 # ------------------------------------------------------------------------------
 DB_USER = "postgres"
-DB_PASS = "1234"     # <-- REPLACE WITH YOUR POSTGRESQL PASSWORD
+DB_PASS = "YOUR_PASSWORD"     # <-- REPLACE WITH YOUR POSTGRESQL PASSWORD
 DB_HOST = "localhost"
 DB_PORT = "5432"
 DB_NAME = "mydb"
