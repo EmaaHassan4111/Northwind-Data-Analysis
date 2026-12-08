@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northwind Analytics</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 850px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+            color: white;
+            padding: 55px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .header p {
+            color: #dbeafe;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .content h2 {
+            color: #0f172a;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .content p {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .feature {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 15px 22px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            background: #f8fafc;
+            padding: 20px;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 27px;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Northwind Analytics</h1>
+            <p>Data Analysis & Business Intelligence Dashboard</p>
+        </div>
+
+        <div class="content">
+            <h2>Welcome to Northwind Report</h2>
+
+            <p>
+                Explore business performance, analyze sales data,
+                discover valuable insights, and support better
+                data-driven decisions.
+            </p>
+
+            <div class="features">
+                <div class="feature">Sales Analysis</div>
+                <div class="feature">Data Visualization</div>
+                <div class="feature">Business Insights</div>
+            </div>
+
+            <a href="northwind_report.html" target="_blank" class="btn">
+                View Full Report →
+            </a>
+        </div>
+
+        <div class="footer">
+            Northwind Analytics | Data Analysis Project
+        </div>
+
+    </div>
+
+</body>
+</html>
